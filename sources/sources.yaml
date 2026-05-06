@@ -1,0 +1,8 @@
+# Список джерел документації. Ключ верхнього рівня — id ресурсу (ім'я теки під sources/).
+# Додайте реальні URL замість прикладів.
+
+resources:
+  example_docs:
+    urls:
+      - "https://docs.python.org/3/library/json.html"
+      - "https://docs.python.org/3/library/pathlib.html"
