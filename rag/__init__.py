@@ -1,1 +1,1 @@
-"""RAG: indexing (write) and interactive console (read) — to be implemented."""
+"""RAG: indexing into Qdrant (`rag write`); interactive console (`rag read`) — TBD."""
