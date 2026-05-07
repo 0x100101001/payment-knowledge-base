@@ -26,6 +26,7 @@ filelock==3.29.0
 frozenlist==1.8.0
 fsspec==2026.4.0
 greenlet==3.5.0
+grpcio==1.80.0
 h11==0.16.0
 h2==4.3.0
 hf-xet==1.5.0
@@ -51,7 +52,10 @@ multidict==6.7.1
 networkx==3.6.1
 nltk==3.9.4
 numpy==2.4.4
+ollama==0.6.2
 openai==2.34.0
+portalocker==3.2.0
+protobuf==7.34.1
 packaging==26.2
 patchright==1.59.1
 pillow==12.2.0
@@ -62,6 +66,7 @@ psutil==7.2.2
 pycparser==3.0
 pydantic==2.13.4
 pydantic_core==2.46.4
+qdrant-client==1.17.1
 pyee==13.0.1
 Pygments==2.20.0
 pyOpenSSL==26.2.0
